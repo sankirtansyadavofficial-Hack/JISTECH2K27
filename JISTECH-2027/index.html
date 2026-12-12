@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JIS TECH 2K27 — JIS College of Engineering | February 2027</title>
+  <meta
+    name="description"
+    content="JIS TECH 2K27 organized by JIS College of Engineering (JIS Group) in February 2027 — featuring 9 signature technical events. Registration Coming Soon."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syncopate:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Mobile Nav Toggle -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" />
+
+  <!-- =========================================================
+       FLOATING GLASS PILL NAVBAR
+       ========================================================= -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#top" class="brand-lockup" aria-label="JIS TECH 2K27 Home">
+        <span class="nav-crest-pill" title="JIS College of Engineering">
+          <img src="assets/img/jisce-logo.png" alt="JIS College of Engineering logo" />
+        </span>
+        <span class="brand-logo">JIS TECH 2K27</span>
+        <span class="nav-crest-pill nav-crest-group" title="JIS Group">
+          <img src="assets/img/jis-group-logo.png" alt="JIS Group logo" />
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#vision">Why JIS Tech?</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#scale">Scale</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <span class="nav-badge" title="February 2027">27</span>
+        <a href="#events" class="nav-login">9 Events</a>
+        <a href="#register-modal" class="btn-pill btn-pill-sm open-modal-btn">Coming Soon</a>
+
+        <label for="nav-toggle" class="nav-hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div class="mobile-drawer">
+      <a href="#vision">Why JIS Tech?</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#events">Events (9)</a>
+      <a href="#partners">In Association With</a>
+      <a href="#scale">Scale</a>
+      <div class="mobile-drawer-actions">
+        <a href="#events" class="btn-outline-pill">9 Events</a>
+        <a href="#register-modal" class="btn-pill open-modal-btn">Coming Soon</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: HERO WITH REAL-TIME 3D COSMIC BLUE RING & SLOW 3D BRAND REVEAL
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero-cosmos" aria-hidden="true">
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+      </div>
+
+      <div class="hero-content">
+        <!-- Slow Cinematic 3D Animated Brand Wordmark: JIS TECH 2K27 -->
+        <h1 class="hero-brand-3d" id="hero-brand" aria-label="JIS TECH 2K27">
+          <span class="char-wrap" style="--i: 0"><span class="char" data-char="J">J</span></span>
+          <span class="char-wrap" style="--i: 1"><span class="char" data-char="I">I</span></span>
+          <span class="char-wrap" style="--i: 2"><span class="char" data-char="S">S</span></span>
+          <span class="char-space" aria-hidden="true"></span>
+          <span class="char-wrap" style="--i: 3"><span class="char" data-char="T">T</span></span>
+          <span class="char-wrap" style="--i: 4"><span class="char" data-char="E">E</span></span>
+          <span class="char-wrap" style="--i: 5"><span class="char" data-char="C">C</span></span>
+          <span class="char-wrap" style="--i: 6"><span class="char" data-char="H">H</span></span>
+          <span class="char-space" aria-hidden="true"></span>
+          <span class="char-wrap" style="--i: 7"><span class="char" data-char="2">2</span></span>
+          <span class="char-wrap" style="--i: 8"><span class="char" data-char="K">K</span></span>
+          <span class="char-wrap" style="--i: 9"><span class="char" data-char="2">2</span></span>
+          <span class="char-wrap" style="--i: 10"><span class="char" data-char="7">7</span></span>
+        </h1>
+
+        <p class="hero-subtitle">TECH FEST THAT SIMPLY INSPIRES</p>
+
+        <div class="hero-cta-wrap">
+          <a href="#events" class="btn-pill btn-pill-hero">Explore JIS TECH 2K27</a>
+        </div>
+
+        <p class="hero-caption">February 2027 &bull; JIS College of Engineering &bull; Registration Coming Soon</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: SHOWCASE CARD WITH 3D DEVICE & PERSPECTIVE FLOOR
+         ========================================================= -->
+    <section class="section-showcase reveal-block" id="showcase">
+      <div class="container">
+        <div class="showcase-card" data-tilt="subtle">
+          <div class="perspective-grid-floor" aria-hidden="true">
+            <div class="grid-plane"></div>
+            <div class="grid-glow"></div>
+          </div>
+
+          <div class="showcase-left">
+            <h2 class="showcase-heading">
+              <span>Build.</span>
+              <span>Innovate.</span>
+              <span>Compete.</span>
+            </h2>
+            <p class="showcase-sub">
+              9 signature technical competitions hosted by JIS College of Engineering in February 2027
+            </p>
+            <div class="showcase-actions">
+              <a href="#events" class="btn-pill btn-pill-md">View All 9 Events</a>
+              <span class="showcase-note">Registration Coming Soon</span>
+            </div>
+          </div>
+
+          <div class="showcase-right">
+            <div class="device-stage">
+              <div class="device-frame" id="showcase-device">
+                <div class="device-notch">
+                  <span class="notch-time">9:41</span>
+                  <span class="notch-pill"></span>
+                  <span class="notch-signal">5G</span>
+                </div>
+
+                <div class="device-header">
+                  <span class="device-icon-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="3"></circle>
+                      <path d="M12 2v3m0 14v3M2 12h3m14 0h3m-3.2-6.8-2.1 2.1M7.3 16.7l-2.1 2.1m0-13.6 2.1 2.1m9.4 9.4 2.1 2.1"></path>
+                    </svg>
+                  </span>
+                  <span class="device-brand">JIS TECH 2K27</span>
+                  <span class="device-icon-btn device-star" aria-hidden="true">&#9733;</span>
+                </div>
+
+                <div class="device-status-label" id="device-status-text">Countdown to Feb 2027</div>
+                <div class="device-timer" id="live-countdown">65:04:12</div>
+
+                <div class="device-location">
+                  <span class="loc-dot" id="device-loc-dot"></span>
+                  <span>JISCE Campus Arena</span>
+                </div>
+
+                <!-- Real-Time 3D Dotted Globe + Interactive Argus-Style Pulse Orb -->
+                <div class="device-globe-area">
+                  <canvas id="showcase-globe-canvas" class="mini-globe-canvas" aria-hidden="true"></canvas>
+
+                  <button type="button" class="connect-orb-btn" id="pass-orb-btn" aria-pressed="false">
+                    <span class="connect-orb-ring"></span>
+                    <span class="connect-orb-core">
+                      <svg class="orb-chevron" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 15 12 8 18 15"></polyline>
+                      </svg>
+                      <span class="orb-label" id="orb-state-label">Preview</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="device-footer-hint" id="device-hint">Registration Coming Soon</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: 3D ORBITING COMET SPHERE + 2 FEATURE CARDS
+         ========================================================= -->
+    <section class="section-vision reveal-block" id="vision">
+      <div class="container">
+        <div class="vision-hero">
+          <div class="planet-stage" aria-hidden="true">
+            <canvas id="planet-canvas" class="planet-canvas"></canvas>
+          </div>
+
+          <div class="vision-copy">
+            <h2 class="section-title">Next-Gen Tech Arena</h2>
+            <p class="section-desc">
+              JIS TECH 2K27 brings together engineers, builders, and creative thinkers across
+              JIS College of Engineering to innovate, integrate, and inspire in February 2027.
+            </p>
+          </div>
+        </div>
+
+        <div class="vision-grid">
+          <article class="feature-card feature-card-beam" data-tilt="card">
+            <div class="feature-visual visual-beam" aria-hidden="true">
+              <div class="beam-arc"></div>
+              <div class="beam-ray"></div>
+              <div class="beam-node"></div>
+            </div>
+            <p class="feature-caption">
+              From Code Fluenza and App - E - Teaser to Robotics and Dig - CAD, every arena challenges
+              precision and creativity.
+            </p>
+          </article>
+
+          <article class="feature-card feature-card-tile" data-tilt="card">
+            <div class="feature-visual visual-grid-tile" aria-hidden="true">
+              <div class="cyber-matrix"></div>
+              <div class="floating-glass-tile">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+            </div>
+            <p class="feature-caption">
+              Backed by JIS Group &amp; JIS College of Engineering with leading innovation chapters and
+              academic councils.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: 3-CARD 3D HIGHLIGHTS + 9 FEATURED EVENTS GRID
+         ========================================================= -->
+    <section class="section-highlights reveal-block" id="highlights">
+      <div class="container">
+        <h2 class="section-title split-title">
+          <span>High-</span><span class="muted-word">Octane</span>
+        </h2>
+
+        <div class="highlights-grid">
+          <article class="highlight-card" data-tilt="card">
+            <div class="highlight-visual visual-sonar" aria-hidden="true">
+              <div class="sonar-stack">
+                <span class="sonar-ring s1"></span>
+                <span class="sonar-ring s2"></span>
+                <span class="sonar-ring s3"></span>
+                <span class="sonar-ring s4"></span>
+                <span class="sonar-core"></span>
+              </div>
+            </div>
+            <h3 class="highlight-label">Coding &amp; App Innovation</h3>
+          </article>
+
+          <article class="highlight-card" data-tilt="card">
+            <div class="highlight-visual visual-burst" aria-hidden="true">
+              <div class="burst-glow"></div>
+              <div class="burst-core"></div>
+              <div class="burst-rays"></div>
+              <div class="shard shard-1"></div>
+              <div class="shard shard-2"></div>
+              <div class="shard shard-3"></div>
+              <div class="shard shard-4"></div>
+            </div>
+            <h3 class="highlight-label">Robotics &amp; Hardware</h3>
+          </article>
+
+          <article class="highlight-card" data-tilt="card">
+            <div class="highlight-visual visual-streaks" aria-hidden="true">
+              <span class="streak st1"></span>
+              <span class="streak st2"></span>
+              <span class="streak st3"></span>
+              <span class="streak st4"></span>
+              <span class="streak st5"></span>
+              <span class="streak st6"></span>
+              <span class="streak st7"></span>
+              <span class="streak st8"></span>
+              <span class="streak st9"></span>
+              <span class="streak st10"></span>
+              <span class="streak st11"></span>
+              <span class="streak st12"></span>
+              <span class="streak st13"></span>
+              <span class="streak st14"></span>
+            </div>
+            <h3 class="highlight-label">Esports &amp; Strategy</h3>
+          </article>
+        </div>
+
+        <!-- Exact 9 Events from JISTech Old Website -->
+        <div class="events-subblock" id="events">
+          <div class="events-header">
+            <h2 class="section-title">Featured Events</h2>
+            <p class="section-desc">
+              Explore all 9 flagship competitions of JIS TECH 2K27 across coding, design, robotics,
+              networking, entrepreneurship, and gaming.
+            </p>
+          </div>
+
+          <div class="events-grid">
+            <!-- 1. Code Fluenza -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <rect x="9" y="9" width="6" height="6"></rect>
+                    <path d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3m-3 5h3M1 9h3m-3 5h3"></path>
+                  </svg>
+                </div>
+                <span class="event-index">01</span>
+              </div>
+              <h3 class="event-title">Code Fluenza</h3>
+              <p class="event-meta">Competitive Programming &amp; Algorithmic Challenge</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 2. B-Plan & Start-up Proposals -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"></path>
+                    <circle cx="12" cy="12" r="4"></circle>
+                  </svg>
+                </div>
+                <span class="event-index">02</span>
+              </div>
+              <h3 class="event-title">B-Plan &amp; Start-up Proposals</h3>
+              <p class="event-meta">Venture Strategy, Business Models &amp; Pitching</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 3. Dig - CAD -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                  </svg>
+                </div>
+                <span class="event-index">03</span>
+              </div>
+              <h3 class="event-title">Dig - CAD</h3>
+              <p class="event-meta">Precision Engineering &amp; 3D CAD Drafting</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 4. App - E - Teaser -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                  </svg>
+                </div>
+                <span class="event-index">04</span>
+              </div>
+              <h3 class="event-title">App - E - Teaser</h3>
+              <p class="event-meta">Mobile &amp; Software Application Development</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 5. Science, Environment & Maths Quiz -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                  </svg>
+                </div>
+                <span class="event-index">05</span>
+              </div>
+              <h3 class="event-title">Science, Environment &amp; Maths Quiz</h3>
+              <p class="event-meta">Analytical Reasoning &amp; STEM Trivia Showdown</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 6. Robotics -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="8" width="18" height="12" rx="3"></rect>
+                    <path d="M12 2v6M8 14h.01M16 14h.01M9 17h6"></path>
+                  </svg>
+                </div>
+                <span class="event-index">06</span>
+              </div>
+              <h3 class="event-title">Robotics</h3>
+              <p class="event-meta">Sand Rover &bull; Water Robot &bull; Line Follower</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 7. Game O' Fun -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="6" y1="12" x2="10" y2="12"></line>
+                    <line x1="8" y1="10" x2="8" y2="14"></line>
+                    <line x1="15" y1="13" x2="15.01" y2="13"></line>
+                    <line x1="18" y1="11" x2="18.01" y2="11"></line>
+                    <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                  </svg>
+                </div>
+                <span class="event-index">07</span>
+              </div>
+              <h3 class="event-title">Game O' Fun</h3>
+              <p class="event-meta">Competitive Gaming &amp; Esports Arena</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 8. Networking Competition -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="5" r="2.5"></circle>
+                    <circle cx="5" cy="19" r="2.5"></circle>
+                    <circle cx="19" cy="19" r="2.5"></circle>
+                    <path d="M10.8 7.2 6.2 16.8M13.2 7.2l4.6 9.6M7.5 19h9"></path>
+                  </svg>
+                </div>
+                <span class="event-index">08</span>
+              </div>
+              <h3 class="event-title">Networking Competition</h3>
+              <p class="event-meta">Routing, Packet Architecture &amp; Network Defense</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- 9. Project Presentation -->
+            <article class="event-card" data-tilt="card">
+              <div class="event-card-top">
+                <div class="track-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                </div>
+                <span class="event-index">09</span>
+              </div>
+              <h3 class="event-title">Project Presentation</h3>
+              <p class="event-meta">Working Prototypes &amp; Hardware/Software Demos</p>
+              <div class="event-footer">
+                <span class="coming-soon-badge">
+                  <span class="pulse-dot"></span>
+                  Registration Coming Soon
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: 3D ECLIPSE ORB + IN ASSOCIATION WITH (7 PARTNERS)
+         ========================================================= -->
+    <section class="section-tracks reveal-block" id="partners">
+      <div class="container">
+        <div class="tracks-header">
+          <h2 class="section-title">In Association With</h2>
+          <p class="section-desc">
+            Powered by the academic councils, innovation labs, and technical chapters collaborating
+            with JIS College of Engineering &amp; JIS Group.
+          </p>
+        </div>
+
+        <div class="eclipse-stage" aria-hidden="true">
+          <canvas id="eclipse-canvas" class="eclipse-canvas"></canvas>
+        </div>
+
+        <p class="tracks-subhead">Official Institutional Partners &amp; Chapters</p>
+
+        <div class="partners-grid">
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame partner-logo-dark">
+              <img src="assets/img/partners/iic.webp" alt="Institution's Innovation Council logo" loading="lazy" />
+            </div>
+            <h3>Institution's Innovation Council</h3>
+          </article>
+
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame">
+              <img src="assets/img/partners/aicte-idealab.webp" alt="AICTE IDEA Lab logo" loading="lazy" />
+            </div>
+            <h3>AICTE IDEA Lab</h3>
+          </article>
+
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame partner-logo-dark">
+              <img src="assets/img/partners/made-in-jis.webp" alt="Made in JIS logo" loading="lazy" />
+            </div>
+            <h3>Made in JIS</h3>
+          </article>
+
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame">
+              <img src="assets/img/partners/iste.webp" alt="ISTE Student Chapter logo" loading="lazy" />
+            </div>
+            <h3>ISTE Student Chapter</h3>
+          </article>
+
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame">
+              <img src="assets/img/partners/csi.png" alt="Computer Society of India logo" loading="lazy" />
+            </div>
+            <h3>Computer Society of India</h3>
+          </article>
+
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame partner-logo-wide">
+              <img src="assets/img/partners/nirf.png" alt="National Institutional Ranking Framework logo" loading="lazy" />
+            </div>
+            <h3>National Institutional Ranking Framework</h3>
+          </article>
+
+          <article class="partner-tile" data-tilt="card">
+            <div class="partner-logo-frame partner-logo-wide">
+              <img src="assets/img/partners/iqac.png" alt="Internal Quality Assurance Cell logo" loading="lazy" />
+            </div>
+            <h3>Internal Quality Assurance Cell</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: REAL-TIME 3D DOTTED ROTATING GLOBE + CALLOUTS + 2 CARDS
+         ========================================================= -->
+    <section class="section-scale reveal-block" id="scale">
+      <div class="container">
+        <div class="globe-showcase">
+          <div class="globe-callout callout-left">
+            <div class="callout-text">
+              <span class="callout-num">9</span>
+              <span class="callout-sub">featured technical competitions</span>
+            </div>
+            <div class="callout-line">
+              <span class="callout-node"></span>
+            </div>
+          </div>
+
+          <div class="globe-3d-wrap" aria-hidden="true">
+            <canvas id="globe-canvas" class="globe-canvas"></canvas>
+          </div>
+
+          <div class="globe-callout callout-right">
+            <div class="callout-line">
+              <span class="callout-node"></span>
+            </div>
+            <div class="callout-text">
+              <span class="callout-num">7</span>
+              <span class="callout-sub">collaborating technical councils &amp; chapters</span>
+            </div>
+          </div>
+
+          <div class="globe-caption">
+            <h2 class="section-title">Many Domains</h2>
+            <p class="section-desc">
+              From coding and app engineering to robotics, CAD, networking, and strategy — built for
+              every aspiring technologist.
+            </p>
+          </div>
+        </div>
+
+        <div class="scale-cards">
+          <article class="feature-card scale-card" data-tilt="card">
+            <div class="scale-visual visual-infinity" aria-hidden="true">
+              <div class="infinity-3d">
+                <span class="inf-loop inf-left"></span>
+                <span class="inf-loop inf-right"></span>
+              </div>
+            </div>
+            <h3 class="scale-card-title">Unlimited team<br />collaboration</h3>
+            <p class="scale-card-sub">Join one or more events to showcase your skills across disciplines</p>
+          </article>
+
+          <article class="feature-card scale-card" data-tilt="card">
+            <div class="scale-visual visual-shield" aria-hidden="true">
+              <div class="shield-glow"></div>
+              <div class="shield-3d">
+                <svg viewBox="0 0 80 92" width="84" height="96" class="shield-svg">
+                  <defs>
+                    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.55" />
+                      <stop offset="50%" stop-color="#2C33FF" stop-opacity="0.3" />
+                      <stop offset="100%" stop-color="#0B0B20" stop-opacity="0.9" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M40 4 L72 16 V44 C72 64 58 80 40 88 C22 80 8 64 8 44 V16 L40 4 Z"
+                    fill="url(#shieldGrad)"
+                    stroke="rgba(195, 190, 255, 0.45)"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span class="shield-emblem">&#9733;</span>
+              </div>
+            </div>
+            <h3 class="scale-card-title">Organized by<br />JISCE &amp; JIS Group</h3>
+            <p class="scale-card-sub">
+              Returning in February 2027 — Registration Coming Soon across all 9 competitions
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: BOTTOM CTA + FLOATING 3D DEVICE & HORIZON GRID
+         ========================================================= -->
+    <section class="section-bottom-cta reveal-block" id="register">
+      <div class="bottom-grid-horizon" aria-hidden="true">
+        <div class="grid-plane"></div>
+        <div class="grid-glow"></div>
+      </div>
+
+      <div class="container bottom-cta-inner">
+        <h2 class="section-title bottom-title">
+          <span>Looking for a premier stage</span>
+          <span>for your <span class="muted-word">innovation?</span></span>
+        </h2>
+
+        <div class="bottom-btn-wrap">
+          <a href="#register-modal" class="btn-pill btn-pill-md open-modal-btn">Registration Coming Soon</a>
+        </div>
+
+        <div class="bottom-device-peek" aria-hidden="true">
+          <div class="device-frame device-peek-frame">
+            <div class="device-notch">
+              <span class="notch-time">9:41</span>
+              <span class="notch-pill"></span>
+              <span class="notch-signal">5G</span>
+            </div>
+
+            <div class="device-header">
+              <span class="device-icon-btn">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 2v3m0 14v3M2 12h3m14 0h3"></path>
+                </svg>
+              </span>
+              <span class="device-brand">JIS TECH 2K27</span>
+              <span class="device-icon-btn device-star">&#9733;</span>
+            </div>
+
+            <div class="device-status-label">Registration Coming Soon</div>
+            <div class="device-timer">FEB 2027</div>
+            <div class="device-location">
+              <span class="loc-dot"></span>
+              <span>JIS College of Engineering</span>
+            </div>
+
+            <div class="device-globe-area">
+              <canvas id="bottom-globe-canvas" class="mini-globe-canvas"></canvas>
+              <div class="connect-orb-btn static-orb">
+                <span class="connect-orb-ring"></span>
+                <span class="connect-orb-core">
+                  <svg class="orb-chevron" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 15 12 8 18 15"></polyline>
+                  </svg>
+                  <span class="orb-label">2K27</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (MATCHING ARGUS CLEAN 4-COLUMN LAYOUT + INSTITUTIONAL LOGOS)
+       ========================================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand-logo footer-logo">JIS TECH 2K27</a>
+          <div class="footer-badges">
+            <div class="inst-badge" title="JIS College of Engineering">
+              <span class="inst-logo-wrap">
+                <img src="assets/img/jisce-logo.png" alt="JIS College of Engineering logo" />
+              </span>
+              <div>
+                <small>Organized By</small>
+                <strong>JISCE, Kalyani</strong>
+              </div>
+            </div>
+            <div class="inst-badge" title="JIS Group">
+              <span class="inst-logo-wrap">
+                <img src="assets/img/jis-group-logo.png" alt="JIS Group logo" />
+              </span>
+              <div>
+                <small>Educational Initiative</small>
+                <strong>JIS Group</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Events</h4>
+          <ul>
+            <li><a href="#events">Code Fluenza</a></li>
+            <li><a href="#events">B-Plan &amp; Start-up Proposals</a></li>
+            <li><a href="#events">Dig - CAD &amp; App - E - Teaser</a></li>
+            <li><a href="#events">Robotics &amp; Game O' Fun</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>More Events</h4>
+          <ul>
+            <li><a href="#events">Science, Env &amp; Maths Quiz</a></li>
+            <li><a href="#events">Networking Competition</a></li>
+            <li><a href="#events">Project Presentation</a></li>
+            <li><a href="#partners">In Association With</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Edition 2K27</h4>
+          <ul>
+            <li><span>February 2027</span></li>
+            <li><a href="#events">Registration Coming Soon</a></li>
+            <li><span>JIS College of Engineering</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <span>&copy; 2027 JIS TECH 2K27</span>
+          <span>JIS College of Engineering &bull; JIS Group</span>
+        </div>
+        <div class="footer-meta">
+          <span>JIS TECH 2K27</span>
+          <span>February 2027 &bull; Registration Coming Soon</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       REGISTRATION COMING SOON MODAL
+       ========================================================= -->
+  <div id="register-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <a href="#top" class="modal-backdrop" id="modal-backdrop-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#top" class="modal-close" id="modal-btn-close" aria-label="Close dialog">&times;</a>
+
+      <div class="modal-crest-row">
+        <span class="modal-crest"><img src="assets/img/jisce-logo.png" alt="JIS College of Engineering" /></span>
+        <span class="modal-crest"><img src="assets/img/jis-group-logo.png" alt="JIS Group" /></span>
+      </div>
+
+      <h3 id="modal-title" class="modal-title">Registration Coming Soon</h3>
+      <p class="modal-sub">
+        Registrations for all 9 events of <strong>JIS TECH 2K27</strong> (February 2027) will open shortly.
+      </p>
+
+      <div class="modal-events-pill-list">
+        <span>Code Fluenza</span>
+        <span>B-Plan &amp; Start-up Proposals</span>
+        <span>Dig - CAD</span>
+        <span>App - E - Teaser</span>
+        <span>Science, Env &amp; Maths Quiz</span>
+        <span>Robotics</span>
+        <span>Game O' Fun</span>
+        <span>Networking Competition</span>
+        <span>Project Presentation</span>
+      </div>
+
+      <button type="button" class="btn-pill btn-pill-full" id="modal-done-btn">Got It</button>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
