@@ -294,6 +294,15 @@ body.js-ready.hero-lit .navbar-wrap {
   padding: 2px;
   overflow: hidden;
   flex-shrink: 0;
+  transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-crest-pill:hover {
+    transform: translateY(-1px) scale(1.06);
+    border-color: rgba(205, 215, 255, 0.85);
+    box-shadow: 0 0 18px rgba(74, 88, 255, 0.65);
+  }
 }
 
 .nav-crest-pill.nav-crest-group {
@@ -1873,6 +1882,15 @@ body.js-ready:not(.hero-cta-visible) .hero-caption {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .modal-crest:hover {
+    transform: translateY(-2px) scale(1.05);
+    border-color: rgba(205, 215, 255, 0.85);
+    box-shadow: 0 0 30px rgba(74, 88, 255, 0.65);
+  }
 }
 
 .modal-crest img {
