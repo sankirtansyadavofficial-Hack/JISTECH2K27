@@ -493,7 +493,8 @@
     ]);
   }
 
-  function buildLatheCanGeometry(radialSegs = 68) {
+  const isSmallViewport = window.innerWidth <= 980;
+  function buildLatheCanGeometry(radialSegs = isSmallViewport ? 44 : 68) {
     // Profile: [radius, y, partFlag] (partFlag: 1 = wrapped printed body, 0 = bare aluminum rim/lid/base)
     const profile = [
       [0.0, -1.08, 0],
@@ -598,7 +599,7 @@
     };
   }
 
-  function buildPlinthGeometry(radialSegs = 48) {
+  function buildPlinthGeometry(radialSegs = isSmallViewport ? 32 : 48) {
     const profile = [
       [0.0, -0.5, 0],
       [0.95, -0.5, 0],
@@ -779,14 +780,20 @@
     };
 
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+    const anisoExt = gl.getExtension("EXT_texture_filter_anisotropic");
+    const maxAniso = anisoExt ? Math.min(4, gl.getParameter(anisoExt.MAX_TEXTURE_MAX_ANISOTROPY_EXT) || 1) : 1;
     const textures = editionCanvases.map((srcCanvas) => {
       const tex = gl.createTexture();
       gl.bindTexture(gl.TEXTURE_2D, tex);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, srcCanvas);
+      gl.generateMipmap(gl.TEXTURE_2D);
+      if (anisoExt && maxAniso > 1) {
+        gl.texParameterf(gl.TEXTURE_2D, anisoExt.TEXTURE_MAX_ANISOTROPY_EXT, maxAniso);
+      }
       return tex;
     });
 
@@ -957,9 +964,9 @@
 
       const aspect = size.w / size.h;
       const proj = mat4Perspective(0.62, aspect, 0.1, 30);
-      const compact = size.w < 640;
-      const sepX = compact ? 0.52 : 0.72;
-      const scaleCan = compact ? 0.76 : 0.92;
+      const compact = size.w < 640 || size.h < 300;
+      const sepX = compact ? 0.50 : 0.72;
+      const scaleCan = compact ? 0.72 : (size.h < 420 || size.w < 1100 ? 0.80 : 0.90);
       const bob1 = prefersReducedMotion ? 0 : Math.sin(t * 1.35) * 0.06;
       const bob2 = prefersReducedMotion ? 0 : Math.cos(t * 1.25) * 0.06;
 
@@ -1090,8 +1097,31 @@
     const pSize = portalCanvas ? createCanvasSizer(portalCanvas) : null;
 
     let smoothProgress = 0;
+    let manualSpin = 0;
+    let dragging = false;
+    let dragStartX = 0;
+    let dragBaseSpin = 0;
+
+    canCanvas.addEventListener("pointerdown", (e) => {
+      dragging = true;
+      dragStartX = e.clientX;
+      dragBaseSpin = manualSpin;
+      if (canCanvas.setPointerCapture) {
+        try { canCanvas.setPointerCapture(e.pointerId); } catch (_) {}
+      }
+    });
+    canCanvas.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      manualSpin = dragBaseSpin + (e.clientX - dragStartX) * 0.014;
+    });
+    const endDrag = () => { dragging = false; };
+    canCanvas.addEventListener("pointerup", endDrag);
+    canCanvas.addEventListener("pointercancel", endDrag);
 
     addSceneTask(section, (t) => {
+      if (!dragging && Math.abs(manualSpin) > 0.001) {
+        manualSpin *= 0.94;
+      }
       const rect = section.getBoundingClientRect();
       const scrollSpan = Math.max(1, section.offsetHeight - window.innerHeight);
       const rawProgress = clamp(-rect.top / scrollSpan, 0, 1);
@@ -1124,8 +1154,8 @@
         spotlightCard.style.transform = `translate3d(0, ${cardY.toFixed(1)}px, ${cardZ.toFixed(1)}px) scale(${cardScale.toFixed(3)})`;
       }
 
-      // Continuous cylindrical 360+ degree spin showing front graphic & back tech specs matrix
-      const rotY = smoothProgress * Math.PI * 2 * 3.5 + pointer.x * 0.35;
+      // Continuous cylindrical 360+ degree spin + touch drag offset
+      const rotY = smoothProgress * Math.PI * 2 * 3.5 + pointer.x * 0.35 + manualSpin;
       const degNormalized = Math.round(((rotY * 180) / Math.PI) % 360);
       const positiveDeg = (degNormalized + 360) % 360;
       if (angleChip) {
@@ -1143,8 +1173,8 @@
 
         const aspect = size.w / size.h;
         const proj = mat4Perspective(0.58, aspect, 0.1, 30);
-        const compact = size.w < 640;
-        const mobileScale = compact ? 0.86 : 0.98;
+        const compact = size.w < 640 || size.h < 300;
+        const mobileScale = size.h < 280 ? 0.92 : compact ? 0.86 : 0.98;
         const zDepth = compact ? -4.35 : -4.2;
         const swayZ = Math.sin(continuousPos * Math.PI) * 0.22;
         const hoverX = Math.sin(t * 1.1) * 0.03;

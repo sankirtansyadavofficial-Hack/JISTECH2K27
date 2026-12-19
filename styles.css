@@ -2376,6 +2376,36 @@ body.js-ready:not(.hero-cta-visible) .hero-caption {
   }
 }
 
+@media (max-height: 540px) and (orientation: landscape) {
+  .hero {
+    min-height: 100svh;
+    padding: 72px 16px 18px;
+  }
+
+  .hero-content {
+    margin-top: 18px;
+  }
+
+  .hero-brand-3d {
+    font-size: clamp(0.95rem, 3vw, 1.45rem);
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.76rem;
+    margin-bottom: 12px;
+  }
+
+  .btn-pill-hero {
+    padding: 11px 24px;
+    font-size: 0.86rem;
+  }
+
+  .hero-caption {
+    margin-top: 8px;
+  }
+}
+
 @media (hover: none), (pointer: coarse) {
   .feature-card:hover,
   .highlight-card:hover,
