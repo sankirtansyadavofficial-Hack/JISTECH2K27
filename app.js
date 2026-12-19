@@ -773,7 +773,7 @@
             orbBtn.classList.add("is-connected");
             orbBtn.setAttribute("aria-pressed", "true");
             orbLabel.textContent = "2K27";
-            statusText.textContent = "Registration Coming Soon";
+            statusText.textContent = "Registration is Live";
             statusText.classList.add("active");
             if (locDot) locDot.classList.add("active");
             if (hintText) hintText.textContent = "9 Events • February 2027 (tap to reset)";
@@ -786,7 +786,7 @@
           statusText.textContent = "Countdown to Feb 2027";
           statusText.classList.remove("active");
           if (locDot) locDot.classList.remove("active");
-          if (hintText) hintText.textContent = "Registration Coming Soon";
+          if (hintText) hintText.textContent = "Registration is Live";
         }
       });
     }
@@ -820,7 +820,7 @@
       }
     }
 
-    // Registration Coming Soon Modal Control
+    // Registration Live Modal Control
     const modal = document.getElementById("register-modal");
 
     const openModal = (e) => {

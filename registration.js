@@ -140,7 +140,7 @@
       tracks: PROJECT_TRACKS.map((t) => ({ name: t.name, desc: t.desc })),
       fee: "School Tier",
       team: "6 Innovation Domains",
-      status: "Registration Open",
+      status: "Registration is Live",
       accent: "#38BDF8",
       secondary: "#2C33FF",
       shortTag: "INTER\nSCHOOL",
@@ -156,7 +156,7 @@
       tracks: PROJECT_TRACKS.map((t) => ({ name: t.name, desc: t.desc })),
       fee: "Rs. 500/-",
       team: "Max 5 Members",
-      status: "Registration Open",
+      status: "Registration is Live",
       accent: "#2C33FF",
       secondary: "#60A5FA",
       shortTag: "INTER\nCOLLEGE",
@@ -172,7 +172,7 @@
       tracks: PROJECT_TRACKS.map((t) => ({ name: t.name, desc: t.desc })),
       fee: "Rs. 500/-",
       team: "Max 5 Members",
-      status: "Registration Open",
+      status: "Registration is Live",
       accent: "#8B5CF6",
       secondary: "#38BDF8",
       shortTag: "INTER\nDEPT",
@@ -188,7 +188,7 @@
       tracks: ev.subTracks.map((s) => ({ name: s, desc: "Official 2K27 Arena Track" })),
       fee: ev.fee,
       team: ev.team,
-      status: "Registration Open",
+      status: "Registration is Live",
       accent: ev.accent,
       secondary: ev.secondary,
       shortTag: ev.shortTag,
@@ -1419,7 +1419,7 @@
       tierChips.forEach((c) => c.classList.toggle("is-selected", c.dataset.modalTier === tierKey));
       if (modalSummaryBox) {
         modalSummaryBox.innerHTML = `
-          <strong>${info.title} &mdash; Registration Open (Feb 2027)</strong>
+          <strong>${info.title} &mdash; Registration is Live (Feb 2027)</strong>
           <div>${info.fee} &bull; ${info.team}</div>
           <ul class="dir-sublist" style="margin-top: 8px;">
             ${info.items.map((item) => `<li>${item}</li>`).join("")}
