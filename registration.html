@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Events &amp; Registration — JIS TECH 2K27 | JIS College of Engineering</title>
+  <meta
+    name="description"
+    content="Explore JIS TECH 2K27 competition categories and flagship events in interactive 3D tech-wrapped editions — Inter School, Inter College, Inter Department, and 7 Events. Registration Coming Soon."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Syncopate:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="registration.css" />
+</head>
+<body id="top">
+  <!-- Mobile Nav Toggle -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" />
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Registration navigation">
+      <div class="brand-lockup">
+        <a
+          href="https://www.jiscollege.ac.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-crest-pill"
+          title="JIS College of Engineering"
+          aria-label="Visit JIS College of Engineering website"
+        >
+          <img src="assets/img/jisce-logo.png" alt="JIS College of Engineering logo" />
+        </a>
+        <a href="index.html" class="brand-logo" aria-label="Back to JIS TECH 2K27 Home">JIS TECH 2K27</a>
+        <a
+          href="https://www.jisgroup.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-crest-pill nav-crest-group"
+          title="JIS Group"
+          aria-label="Visit JIS Group website"
+        >
+          <img src="assets/img/jis-group-logo.png" alt="JIS Group logo" />
+        </a>
+      </div>
+
+      <div class="nav-center-seal" aria-hidden="true">
+        <span class="seal-dot"></span>
+        <span>EVENT ARENA 2K27</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#can-reel">3D Reel</a></li>
+        <li><a href="#pedestal">4 Tiers</a></li>
+        <li><a href="#directory">All Events</a></li>
+        <li><a href="#register-cta">Register Now</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="index.html" class="nav-back-link">Home</a>
+        <button type="button" class="btn-pill btn-pill-sm open-reg-modal" data-tier="college">Register Now</button>
+
+        <label for="nav-toggle" class="nav-hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer">
+      <a href="index.html">Back to Main Website</a>
+      <a href="#can-reel">3D Tech Can Reel</a>
+      <a href="#pedestal">4 Competition Tiers</a>
+      <a href="#directory">Complete Event List</a>
+      <a href="#register-cta">Register Now</a>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn-pill open-reg-modal" data-tier="college">Register Now</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-frame-shell">
+    <!-- =========================================================
+         SECTION 1: HERO WITH GIANT CONDENSED TYPE & 2 FLOATING 3D WEBGL CANS
+         ========================================================= -->
+    <section class="reg-hero" id="reg-hero">
+      <div class="hero-confetti-layer" aria-hidden="true">
+        <span class="tech-dash" style="top: 18%; left: 10%; --r: 22deg;"></span>
+        <span class="tech-dash cyan" style="top: 25%; left: 26%; --r: -32deg; animation-delay: -1.4s;"></span>
+        <span class="tech-dash blue" style="top: 20%; right: 20%; --r: 40deg; animation-delay: -2.6s;"></span>
+        <span class="tech-dash" style="top: 42%; right: 9%; --r: -18deg; animation-delay: -0.9s;"></span>
+        <span class="tech-dash cyan" style="bottom: 24%; left: 14%; --r: 15deg; animation-delay: -3.2s;"></span>
+        <span class="tech-dash blue" style="bottom: 28%; right: 22%; --r: -26deg; animation-delay: -4.1s;"></span>
+      </div>
+
+      <div class="hero-top-meta">
+        <span class="hero-kicker-pill">
+          <span class="seal-dot"></span>
+          JIS TECH 2K27 &bull; February 2027 Registration Arena
+        </span>
+        <div class="hero-edition-badges">
+          <span>3 Project Competition Tiers</span>
+          <span>18 Technical Tracks</span>
+          <span>7 Flagship Events</span>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="hero-giant-headline" id="hero-headline" aria-hidden="true">EXPLORE EVENTS</div>
+        <canvas id="hero-cans-canvas" class="hero-cans-canvas" aria-label="Interactive 3D tech-wrapped soda cans"></canvas>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="hero-bottom-copy">
+          <h1>Tech Editions Unpacked on Scroll</h1>
+          <p>
+            Scroll down as the 3D tech-wrapped edition can spins to reveal all 4 competition categories,
+            6 engineering project domains, and 7 flagship competitions with fees &amp; team rules.
+          </p>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#can-reel" class="btn-outline-pill">Scroll Tech Can Reel</a>
+          <button type="button" class="btn-pill btn-pill-hero open-reg-modal" data-tier="events">Register Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Torn Organic Edge Transition -->
+    <div class="torn-divider" aria-hidden="true" style="background: #05071b;">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path
+          d="M0,22 L48,34 L95,18 L148,38 L210,16 L264,42 L322,20 L385,36 L448,14 L510,40 L574,19 L635,44 L702,16 L768,38 L835,14 L896,41 L960,18 L1022,40 L1085,15 L1148,39 L1212,20 L1278,42 L1340,17 L1396,35 L1440,22 L1440,60 L0,60 Z"
+          fill="#06081c"
+        />
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION 2: STICKY SCROLL 3D CAN ROTATION ("EACH EVENT COMES FORWARD")
+         ========================================================= -->
+    <section class="scroll-showcase" id="can-reel">
+      <div class="scroll-sticky-viewport">
+        <div class="sticky-arena-glow" aria-hidden="true"></div>
+
+        <!-- Horizontal Scroll-Driven Kinetic Background Wordmark -->
+        <div class="scroll-marquee-track" id="scroll-marquee-track" aria-hidden="true">
+          <div class="scroll-marquee-text" id="scroll-marquee-text">
+            JIS TECH 2K27 &bull; INTER SCHOOL &bull; INTER COLLEGE &bull; INTER DEPARTMENT &bull; CODE FLUENZA &bull; ROBOTICS &bull; GAME O' FUN &bull; DIG CAD &bull; STEM QUIZ
+          </div>
+        </div>
+
+        <!-- Tubik Figure-8 Dual Circle Portal Window -->
+        <div class="figure8-portal" aria-hidden="true">
+          <div class="figure8-circle top"></div>
+          <div class="figure8-circle bottom"></div>
+          <canvas id="portal-canvas" class="portal-canvas"></canvas>
+        </div>
+
+        <div class="sticky-grid">
+          <!-- Left: Rotating 3D Tech Can -->
+          <div class="sticky-can-stage">
+            <canvas id="scroll-can-canvas" class="scroll-can-canvas" aria-label="Scroll-driven 3D rotating JIS TECH 2K27 edition can"></canvas>
+            <span class="can-rotation-chip" id="can-angle-chip">Scroll to Spin Can &amp; Unlock Events</span>
+          </div>
+
+          <!-- Right: Coming Forward Active Edition Card -->
+          <div class="sticky-event-deck">
+            <article class="event-spotlight-card" id="event-spotlight-card" aria-live="polite">
+              <div class="spotlight-head">
+                <span class="spotlight-badge" id="sp-badge">Category 01</span>
+                <span class="spotlight-index" id="sp-index">01 / 10</span>
+              </div>
+
+              <h2 class="spotlight-title" id="sp-title">Inter School Competition</h2>
+              <p class="spotlight-subtitle" id="sp-subtitle">
+                6 school-level project tracks covering Robotics, Green Engineering, Healthcare, Smart AI, Management &amp; Tech-Era.
+              </p>
+
+              <div class="spotlight-tracks-list" id="sp-tracks"></div>
+
+              <div class="spotlight-specs-row" id="sp-specs"></div>
+
+              <div class="spotlight-actions">
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLScjFTTc83zVJwSZjJHz9snpPhFp_BkO53a2QppBFa3PnoYeFA/viewform?usp=publish-editor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-pill btn-pill-md"
+                  id="sp-reg-btn"
+                >
+                  Register Now &mdash; Inter School
+                </a>
+                <a href="#directory" class="btn-outline-pill">View Full Grid</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Interactive 10-Edition Step Rail -->
+        <div class="edition-step-rail" id="edition-step-rail" role="tablist" aria-label="Jump to event edition"></div>
+      </div>
+    </section>
+
+    <!-- Torn Divider Into Pedestal Showcase -->
+    <div class="torn-divider" aria-hidden="true" style="background: #040514;">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path
+          d="M0,18 L60,36 L124,14 L188,40 L252,16 L320,38 L392,15 L458,42 L530,19 L602,38 L675,14 L745,42 L815,17 L888,39 L958,15 L1028,41 L1098,18 L1168,40 L1240,14 L1312,38 L1378,19 L1440,34 L1440,60 L0,60 Z"
+          fill="#06081c"
+        />
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION 3: 4 STEPPED 3D PLINTH PEDESTAL CANS (TUBIK FINALE)
+         ========================================================= -->
+    <section class="pedestal-section" id="pedestal">
+      <div class="container">
+        <div class="section-header-center">
+          <h2 class="section-title">All 4 Competition Lineups</h2>
+          <p class="section-desc">
+            Select any stepped tech edition can to inspect its competition tracks, entry fee, and team capacity.
+          </p>
+        </div>
+
+        <div class="pedestal-stage-card">
+          <div class="pedestal-canvas-wrap">
+            <canvas id="pedestal-cans-canvas" class="pedestal-cans-canvas" aria-label="Four 3D tech cans on stepped pedestals"></canvas>
+          </div>
+
+          <div class="pedestal-labels-grid">
+            <button type="button" class="pedestal-tier-btn is-active" data-pedestal-tab="school" data-pedestal-idx="0">
+              <small>Edition 01</small>
+              <h3>Inter School Competition</h3>
+              <p>6 Project Tracks &bull; School Innovation</p>
+            </button>
+
+            <button type="button" class="pedestal-tier-btn" data-pedestal-tab="college" data-pedestal-idx="1">
+              <small>Edition 02</small>
+              <h3>Inter College Competition</h3>
+              <p>6 Project Tracks &bull; Rs. 500/- &bull; Max 5</p>
+            </button>
+
+            <button type="button" class="pedestal-tier-btn" data-pedestal-tab="department" data-pedestal-idx="2">
+              <small>Edition 03</small>
+              <h3>Inter Department Competition</h3>
+              <p>6 Project Tracks &bull; Rs. 500/- &bull; Max 5</p>
+            </button>
+
+            <button type="button" class="pedestal-tier-btn" data-pedestal-tab="events" data-pedestal-idx="3">
+              <small>Edition 04</small>
+              <h3>7 Flagship Events</h3>
+              <p>Coding, Robotics, Gaming, CAD, Quiz &amp; B-Plan</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: COMPLETE INTERACTIVE 4-TAB DIRECTORY (EXACT OLD REGISTRATION EVENTS)
+         ========================================================= -->
+    <section class="directory-section" id="directory">
+      <div class="container">
+        <div class="section-header-center">
+          <h2 class="section-title">Complete Competition &amp; Event Directory</h2>
+          <p class="section-desc">
+            Exact competition categories, domain themes, entry fees, and team limits for JIS TECH 2K27.
+          </p>
+        </div>
+
+        <div class="directory-tabs" role="tablist" aria-label="Competition categories">
+          <button type="button" class="dir-tab-btn is-active" data-tab="school" role="tab" aria-selected="true">
+            Inter School Competition (6)
+          </button>
+          <button type="button" class="dir-tab-btn" data-tab="college" role="tab" aria-selected="false">
+            Inter College Competition (6)
+          </button>
+          <button type="button" class="dir-tab-btn" data-tab="department" role="tab" aria-selected="false">
+            Inter Department Competition (6)
+          </button>
+          <button type="button" class="dir-tab-btn" data-tab="events" role="tab" aria-selected="false">
+            Events (7)
+          </button>
+        </div>
+
+        <!-- TAB 1: INTER SCHOOL COMPETITION -->
+        <div class="directory-panel is-active" id="panel-school" role="tabpanel">
+          <div class="panel-header-row">
+            <div>
+              <h3>Inter School Competition</h3>
+              <p>6 dedicated innovation domains for school participants showcasing working models and concepts.</p>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLScjFTTc83zVJwSZjJHz9snpPhFp_BkO53a2QppBFa3PnoYeFA/viewform?usp=publish-editor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-sm"
+            >Register Now</a>
+          </div>
+          <div class="tracks-cards-grid" id="grid-school"></div>
+          <div class="panel-register-bar">
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLScjFTTc83zVJwSZjJHz9snpPhFp_BkO53a2QppBFa3PnoYeFA/viewform?usp=publish-editor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-md"
+            >
+              Register Now for Inter School Competition
+            </a>
+          </div>
+        </div>
+
+        <!-- TAB 2: INTER COLLEGE COMPETITION -->
+        <div class="directory-panel" id="panel-college" role="tabpanel">
+          <div class="panel-header-row">
+            <div>
+              <h3>Inter College Competition</h3>
+              <p>6 multidisciplinary engineering &amp; technology tracks &bull; Entry Fee: Rs. 500/- &bull; Max Team Members: 5.</p>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/1oupar4XIfruq6cKu1YA9h7ripY7F0yQ9QhBgpxy_l1g/edit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-sm"
+            >Register Now</a>
+          </div>
+          <div class="tracks-cards-grid" id="grid-college"></div>
+          <div class="panel-register-bar">
+            <a
+              href="https://docs.google.com/forms/d/1oupar4XIfruq6cKu1YA9h7ripY7F0yQ9QhBgpxy_l1g/edit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-md"
+            >
+              Register Now for Inter College Competition
+            </a>
+          </div>
+        </div>
+
+        <!-- TAB 3: INTER DEPARTMENT COMPETITION -->
+        <div class="directory-panel" id="panel-department" role="tabpanel">
+          <div class="panel-header-row">
+            <div>
+              <h3>Inter Department Competition</h3>
+              <p>6 intra-campus department project tracks &bull; Entry Fee: Rs. 500/- &bull; Max Team Members: 5.</p>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfVIpkbnwa7Oj5uJYeIvbuROnIdGO2EcWaNM354aj3Dht_86A/viewform?usp=publish-editor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-sm"
+            >Register Now</a>
+          </div>
+          <div class="tracks-cards-grid" id="grid-department"></div>
+          <div class="panel-register-bar">
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfVIpkbnwa7Oj5uJYeIvbuROnIdGO2EcWaNM354aj3Dht_86A/viewform?usp=publish-editor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-md"
+            >
+              Register Now for Inter Department Competition
+            </a>
+          </div>
+        </div>
+
+        <!-- TAB 4: 7 FLAGSHIP EVENTS -->
+        <div class="directory-panel" id="panel-events" role="tabpanel">
+          <div class="panel-header-row">
+            <div>
+              <h3>Flagship Events</h3>
+              <p>All 7 specialized competitions spanning Code-Fluenza, B-Plan, Robotics, Game O' Fun, App-E-Teaser, Dig-CAD &amp; Quiz.</p>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/1n3TOjLsoIueXBXdk0RLvd8cmbt6NrewS34tNYeR0gAg/edit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-sm"
+            >Register Now</a>
+          </div>
+          <div class="tracks-cards-grid events-4col" id="grid-events"></div>
+          <div class="panel-register-bar">
+            <a
+              href="https://docs.google.com/forms/d/1n3TOjLsoIueXBXdk0RLvd8cmbt6NrewS34tNYeR0gAg/edit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill-md"
+            >
+              Register Now for Events
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: BOTTOM HEROIC "REGISTER NOW" BUTTON & FOOTER
+         ========================================================= -->
+    <section class="bottom-register-cta" id="register-cta">
+      <div class="container">
+        <h2 class="section-title">Ready to Claim Your 2K27 Arena?</h2>
+        <p>
+          Pick your category across Inter School, Inter College, Inter Department, or our 7 Flagship Events.
+          JIS TECH 2K27 online registration is now open for February 2027.
+        </p>
+        <div class="bottom-cta-buttons">
+          <button type="button" class="btn-pill btn-pill-hero open-reg-modal" data-tier="events">
+            Register Now
+          </button>
+          <a href="index.html" class="btn-outline-pill">Back to Main Site</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-inner">
+        <div class="footer-badges">
+          <a
+            href="https://www.jiscollege.ac.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inst-badge"
+            title="JIS College of Engineering"
+            aria-label="Visit JIS College of Engineering website"
+          >
+            <span class="inst-logo-wrap">
+              <img src="assets/img/jisce-logo.png" alt="JIS College of Engineering logo" />
+            </span>
+            <div>
+              <small>Organized By</small>
+              <strong>JISCE, Kalyani</strong>
+            </div>
+          </a>
+          <a
+            href="https://www.jisgroup.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inst-badge"
+            title="JIS Group"
+            aria-label="Visit JIS Group website"
+          >
+            <span class="inst-logo-wrap">
+              <img src="assets/img/jis-group-logo.png" alt="JIS Group logo" />
+            </span>
+            <div>
+              <small>Educational Initiative</small>
+              <strong>JIS Group</strong>
+            </div>
+          </a>
+        </div>
+
+        <p class="footer-copy">
+          &copy; 2027 JIS TECH 2K27 &bull; February 2027 &bull; Registration Open
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive 2K27 Registration Pass Summary Modal -->
+  <div id="register-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="reg-modal-title">
+    <div class="modal-backdrop" id="modal-backdrop-close" aria-label="Close modal"></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-btn-close" aria-label="Close dialog">&times;</button>
+
+      <div class="modal-crest-row">
+        <a
+          href="https://www.jiscollege.ac.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal-crest"
+          title="JIS College of Engineering"
+          aria-label="Visit JIS College of Engineering website"
+        ><img src="assets/img/jisce-logo.png" alt="JIS College of Engineering" /></a>
+        <a
+          href="https://www.jisgroup.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal-crest"
+          title="JIS Group"
+          aria-label="Visit JIS Group website"
+        ><img src="assets/img/jis-group-logo.png" alt="JIS Group" /></a>
+      </div>
+
+      <h3 id="reg-modal-title" class="modal-title">Register for JIS TECH 2K27</h3>
+      <p class="modal-sub">
+        Select your competition category below to review fees, team limits, and open the official registration form.
+      </p>
+
+      <div class="modal-tier-selector" id="modal-tier-selector">
+        <button type="button" class="modal-tier-chip" data-modal-tier="school">Inter School Competition</button>
+        <button type="button" class="modal-tier-chip" data-modal-tier="college">Inter College Competition</button>
+        <button type="button" class="modal-tier-chip" data-modal-tier="department">Inter Department Competition</button>
+        <button type="button" class="modal-tier-chip" data-modal-tier="events">7 Flagship Events</button>
+      </div>
+
+      <div class="modal-summary-box" id="modal-summary-box"></div>
+
+      <a
+        href="https://docs.google.com/forms/d/1n3TOjLsoIueXBXdk0RLvd8cmbt6NrewS34tNYeR0gAg/edit"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-pill btn-pill-full"
+        id="modal-done-btn"
+      >Open Registration Form</a>
+    </div>
+  </div>
+
+  <script src="registration.js" defer></script>
+</body>
+</html>
